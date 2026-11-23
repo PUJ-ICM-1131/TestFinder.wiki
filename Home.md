@@ -15,7 +15,5 @@ arbol de navegación
 
 Diagrama de entidades
 
-<img width="1530" height="1020" alt="diagrama entidades" src="https://github.com/user-attachments/assets/d8c0a707-d4fa-4357-8a3d-2ddc87f19453" />
-
-
+<img width="2029" height="769" alt="diagrama entidades" src="https://github.com/user-attachments/assets/a16903d6-da81-4098-8d5c-1f92871649d4" />
 
