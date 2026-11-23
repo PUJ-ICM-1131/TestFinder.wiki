@@ -9,7 +9,7 @@ test finder es una aplicación enfocada en la facilitación en el proceso de las
 
 arbol de navegación
 
-<img width="600" height="400" alt="login usuario" src="https://github.com/user-attachments/assets/311d35cb-a2cb-4059-97bf-0f15bbbc83de" />
+<img width="1634" height="956" alt="navegacion" src="https://github.com/user-attachments/assets/c5210a6c-7710-445b-87cd-7c6366e33d0f" />
 
 Diagrama de entidades
 
