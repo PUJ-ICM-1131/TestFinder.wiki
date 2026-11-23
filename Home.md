@@ -3,8 +3,7 @@
 
 test finder es una aplicación enfocada en la facilitación en el proceso de las empresas para encontrar clientes dispuestos a participar en grupos focales de muestras de productos para hacer estudios del mercado
 
-[Lean Canvas](https://github.com/user-attachments/files/35256363/TestFinder.pdf)
-
+[Lean Canvas actualizado](https://github.com/user-attachments/files/35256363/TestFinder.pdf)
 
 [Presentación 1](https://github.com/user-attachments/files/33702469/Purple.Pink.Gradient.Mobile.Application.Presentation.pdf)
 
