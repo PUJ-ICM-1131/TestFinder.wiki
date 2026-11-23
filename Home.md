@@ -5,8 +5,6 @@ test finder es una aplicación enfocada en la facilitación en el proceso de las
 
 [Lean Canvas](https://github.com/user-attachments/files/33702207/Guia-lean-canvas.pdf)
 
-[diagrama De entidades](https://github.com/user-attachments/files/33702236/diagrama.entidades.pdf)
-
 [Presentación 1](https://github.com/user-attachments/files/33702469/Purple.Pink.Gradient.Mobile.Application.Presentation.pdf)
 
 arbol de navegación
